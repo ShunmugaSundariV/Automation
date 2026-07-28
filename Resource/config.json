@@ -1,0 +1,26 @@
+{
+    "browser": "chromium",
+    "headless": false,
+    "baseURL": "https://www.saucedemo.com",
+    "timeout": 30000,
+
+    "username": "standard_user",
+    "password": "secret_sauce",
+
+    "invalidUsername": "invalid_user",
+    "invalidPassword": "invalid_password",
+
+    "firstName": "Shunmuga",
+    "lastName": "Sundari",
+    "postalCode": "600001",
+
+    "mcp": {
+        "enabled": false,
+        "endpoint": ""
+    },
+
+    "ai": {
+        "enabled": false,
+        "provider": ""
+    }
+}
